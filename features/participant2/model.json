@@ -1,0 +1,100 @@
+{
+  "base_columns": [
+    "Добавления в список желаемого (тыс.)",
+    "Просмотры трейлера (тыс.)",
+    "Год выпуска",
+    "Многопользовательский режим",
+    "Ранний доступ",
+    "Поддержка контроллеров",
+    "Количество поддерживаемых языков",
+    "Размер игры (ГБ)",
+    "Возрастное ограничение",
+    "Жанр",
+    "Игровой движок",
+    "Инди-игра",
+    "Размер команды",
+    "Цена в долларах"
+  ],
+  "catboost_params": {
+    "loss_function": "Logloss",
+    "thread_count": 4,
+    "verbose": false,
+    "allow_writing_files": false,
+    "depth": 2,
+    "iterations": 600,
+    "learning_rate": 0.035,
+    "l2_leaf_reg": 6,
+    "cat_features": [
+      "Жанр",
+      "Игровой движок"
+    ]
+  },
+  "random_seed": 42,
+  "baseline_roc_auc": {
+    "mean_auc": 0.8858718872070312,
+    "std_auc": 0.007642963740476241,
+    "oof_auc": 0.8857229614257813,
+    "temporal_auc": 0.8793734935963073,
+    "fold_1": 0.8795738220214844,
+    "fold_2": 0.8797073364257812,
+    "fold_3": 0.8894615173339844,
+    "fold_4": 0.8831062316894531,
+    "fold_5": 0.8975105285644531
+  },
+  "baseline_preprocessing": "model.py:prepare",
+  "final_model": {
+    "feature_columns": [
+      "Добавления в список желаемого (тыс.)",
+      "Просмотры трейлера (тыс.)",
+      "Год выпуска",
+      "Многопользовательский режим",
+      "Ранний доступ",
+      "Поддержка контроллеров",
+      "Количество поддерживаемых языков",
+      "Размер игры (ГБ)",
+      "Возрастное ограничение",
+      "Жанр",
+      "Игровой движок",
+      "Инди-игра",
+      "Размер команды",
+      "Цена в долларах",
+      "genre_wishlist_median",
+      "wishlist_vs_genre",
+      "wishlist_genre_log_gap",
+      "genre_price_median",
+      "indie_price_median",
+      "genre_indie_price_median",
+      "price_vs_genre",
+      "price_vs_indie",
+      "price_vs_genre_indie",
+      "price_genre_indie_log_gap",
+      "is_free",
+      "price_missing",
+      "genre_multiplayer",
+      "genre_multiplayer_frequency"
+    ],
+    "blocks": [
+      "genre_relative",
+      "price_relative",
+      "multiplayer_genre"
+    ],
+    "catboost_params": {
+      "loss_function": "Logloss",
+      "thread_count": 4,
+      "verbose": false,
+      "allow_writing_files": false,
+      "depth": 2,
+      "iterations": 600,
+      "learning_rate": 0.035,
+      "l2_leaf_reg": 6,
+      "cat_features": [
+        "Жанр",
+        "Игровой движок",
+        "genre_multiplayer"
+      ]
+    },
+    "random_seed": 42,
+    "model_path": "results_features/model.cbm",
+    "transformer_path": "results_features/feature_engineer.joblib"
+  }
+}

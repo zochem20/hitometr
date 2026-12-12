@@ -830,7 +830,7 @@ def previous_validation(report):
 
 
 def methods_page():
-    st.subheader("Как модель получает прогноз", help="Схема прежней демо-модели.")
+    st.subheader("Как модель получает прогноз")
     st.html("""
         <section class="model-flow" aria-label="Архитектура прогноза">
           <div class="flow-node">Характеристики игры</div>
@@ -838,12 +838,12 @@ def methods_page():
           <div class="flow-node">Обработка данных и подготовка признаков</div>
           <div class="flow-arrow" aria-hidden="true"></div>
           <div class="flow-branches">
-            <div class="flow-node">Логистическая регрессия спроса</div>
-            <div class="flow-node">CatBoost</div>
-            <div class="flow-node">Квадратичная пробит-регрессия</div>
+            <div class="flow-node">Опорные пробит-модели</div>
+            <div class="flow-node">Гребневая регрессия</div>
+            <div class="flow-node">Модели CatBoost</div>
           </div>
           <div class="flow-arrow" aria-hidden="true"></div>
-          <div class="flow-node">Объединение прогнозов с заданными весами</div>
+          <div class="flow-node">Базовая оценка V83 и поправки V85 и V86</div>
           <div class="flow-arrow" aria-hidden="true"></div>
           <div class="flow-node flow-output">Потенциал вашей игры и объяснение результата</div>
         </section>

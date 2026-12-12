@@ -1,0 +1,33 @@
+{
+  "source_filename": "submission_v86.csv",
+  "repository_filename": "submission.csv",
+  "rows": 1600,
+  "sha256": "8b2480424cba9581904751815323dc116d20ad14d4f1bfa360110978f7d9d3e3",
+  "kaggle_public_roc_auc": 0.88118,
+  "selected_as_shown": true,
+  "kaggle_submitter_displayed": "soft",
+  "kaggle_submission_status": "Complete",
+  "kaggle_evidence": "reports/kaggle/v86-submission.webp",
+  "rebuild": {
+    "script": "competition/build_v86.py",
+    "base_predictions": "competition/submission_v85.csv",
+    "base_sha256": "c62f5cb48e10290a67be8b4c6d2652d295c364f9a8b9f76913fa1f2de826fa71",
+    "output": "outputs/submission_v86_rebuilt.csv",
+    "historical_pipeline_reconstructed": true,
+    "changed_predictions_vs_v85": 90,
+    "matching_ranks": 1600
+  },
+  "kaggle_team_name": "Soft",
+  "selected_submissions": [
+    "submission_v87.csv",
+    "submission_v86.csv",
+    "submission_v85.csv",
+    "submission_v83.csv",
+    "submission_v79.csv"
+  ],
+  "leaderboard_snapshot": {
+    "public_rank": 1,
+    "public_roc_auc": 0.88118,
+    "evidence": "reports/kaggle/soft-public-leaderboard.webp"
+  }
+}
