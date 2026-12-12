@@ -1,0 +1,24 @@
+[theme]
+base = "dark"
+primaryColor = "#99DEFD"
+backgroundColor = "#090D19"
+secondaryBackgroundColor = "#11192C"
+textColor = "#F3F6FF"
+borderColor = "#3F5171"
+dataframeBorderColor = "#3F5171"
+dataframeHeaderBackgroundColor = "#1A2640"
+showWidgetBorder = true
+baseRadius = "0.65rem"
+buttonRadius = "0.65rem"
+greenColor = "#99DEFD"
+redColor = "#FCA2AA"
+blueColor = "#8A9AFF"
+chartCategoricalColors = ["#99DEFD", "#8A9AFF", "#FCA2AA", "#8190AC"]
+chartSequentialColors = ["#11192C", "#111C34", "#99DEFD", "#A0F2DA", "#F3F6FF"]
+font = "sans serif"
+
+[client]
+showErrorDetails = "none"
+
+[browser]
+gatherUsageStats = false

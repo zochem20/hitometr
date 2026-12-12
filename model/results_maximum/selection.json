@@ -1,0 +1,13 @@
+{
+  "candidate": "quadratic_5_0.35",
+  "specs": [
+    [
+      "quadratic",
+      5
+    ]
+  ],
+  "baseline_weight": 0.65,
+  "weights": [
+    0.35
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "experiment": "demand_3_weight_0.75",
+  "knots": 3,
+  "demand_weight": 0.75
+}

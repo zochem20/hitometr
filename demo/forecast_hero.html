@@ -1,0 +1,19 @@
+<section class="hero">
+  <div class="hero-copy">
+    <h1>{{title}}</h1>
+    <p>{{subtitle}}</p>
+  </div>
+  <div class="hero-art">
+    <span hidden class="pad-engine">/* THREE_ENGINE */</span>
+    <canvas class="pad-view" data-scene="{{scene}}" tabindex="0" role="application" aria-label="{{label}}. Вращайте перетаскиванием или стрелками. Двойной щелчок или Home вернёт исходный вид."></canvas>
+  </div>
+</section>
+<script>
+(() => {
+ const source=document.querySelector('.pad-engine');
+ const script=document.createElement('script');
+ script.src='data:text/javascript;base64,'+source.textContent;
+ script.onload=()=>script.remove();
+ document.head.appendChild(script);
+})();
+</script>

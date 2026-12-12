@@ -1,0 +1,61 @@
+{
+  "experiment": "genre_relative+price_relative+multiplayer_genre",
+  "algorithm": "catboost",
+  "features": [
+    "Добавления в список желаемого (тыс.)",
+    "Просмотры трейлера (тыс.)",
+    "Год выпуска",
+    "Многопользовательский режим",
+    "Ранний доступ",
+    "Поддержка контроллеров",
+    "Количество поддерживаемых языков",
+    "Размер игры (ГБ)",
+    "Возрастное ограничение",
+    "Жанр",
+    "Игровой движок",
+    "Инди-игра",
+    "Размер команды",
+    "Цена в долларах",
+    "genre_wishlist_median",
+    "wishlist_vs_genre",
+    "wishlist_genre_log_gap",
+    "genre_price_median",
+    "indie_price_median",
+    "genre_indie_price_median",
+    "price_vs_genre",
+    "price_vs_indie",
+    "price_vs_genre_indie",
+    "price_genre_indie_log_gap",
+    "is_free",
+    "price_missing",
+    "genre_multiplayer",
+    "genre_multiplayer_frequency"
+  ],
+  "parameters": {
+    "depth": 2,
+    "iterations": 600,
+    "learning_rate": 0.035,
+    "l2_leaf_reg": 6
+  },
+  "base_features": [
+    "Добавления в список желаемого (тыс.)",
+    "Просмотры трейлера (тыс.)",
+    "Год выпуска",
+    "Многопользовательский режим",
+    "Ранний доступ",
+    "Поддержка контроллеров",
+    "Количество поддерживаемых языков",
+    "Размер игры (ГБ)",
+    "Возрастное ограничение",
+    "Жанр",
+    "Игровой движок",
+    "Инди-игра",
+    "Размер команды",
+    "Цена в долларах"
+  ],
+  "feature_blocks": [
+    "genre_relative",
+    "price_relative",
+    "multiplayer_genre"
+  ]
+}
