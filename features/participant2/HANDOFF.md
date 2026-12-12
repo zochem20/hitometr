@@ -2,7 +2,7 @@
 
 | Материал | Файл или значение |
 | --- | --- |
-| Финальный CSV | [submission.csv](submission.csv). 1 600 строк в порядке шаблона, прогноз класса 1. |
+| Финальный CSV | [submission.csv](../../submission.csv). 1 600 строк в порядке шаблона, прогноз класса 1. |
 | Параметры | [model.json](model.json). Параметры бейзлайна на верхнем уровне, финальная конфигурация в `final_model`. |
 | Разбиение | [folds.json](folds.json). 5 фолдов с массивами `train_ids` и `valid_ids`. |
 | Исходный код | [model.py](model.py), [feature_ablation.py](feature_ablation.py), [src/features.py](src/features.py). |

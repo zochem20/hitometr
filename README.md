@@ -37,7 +37,7 @@ python -m streamlit run demo/app.py --server.address 127.0.0.1 --server.headless
 
 ```bash
 python eda/audit.py data/train.csv --out outputs/eda
-python demo/rebuild_submission.py --output outputs/submission_demo.csv
+python demo/rebuild_submission.py --output outputs/submission_current_site.csv
 ```
 
 Для тестов модуля признаков из корня выполните `python -m pytest -q features/tests demo/tests`. Тестам на реальных данных нужен `data/train.csv`. Для обновления офлайн-срезов выполните `python demo/dashboard_data.py`. Для абляций используйте [инструкцию участника № 3](features/README_FOR_TEAM.md). При переобучении сохранённого эксперимента на другой машине строгая сверка метрик может остановить скрипт. Сравнение архивных прогнозов и результаты нового обучения нужно записывать раздельно.
